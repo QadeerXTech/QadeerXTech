@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1F17,50:00C853,100:0B1F17&height=220&section=header&text=ABDUL%20QADEER%20BROHI&fontSize=44&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=QADEER%20XD%20%E2%80%A2%20WHATSAPP%20BOT%20DEVELOPER%20%E2%80%A2%20API%20ENGINEER&descAlignY=58&descSize=16" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2500&pause=900&color=00E676&center=true&vCenter=true&width=720&height=50&lines=FALCON+MD+%7C+80+SERVERS+%7C+578%2B+SESSIONS;QADEER+XTECH+APIS+%7C+MEDIA+%2B+AI;MY+OWN+BAILEYS+FORK;BUILDING+BOTS+THAT+NEVER+SLEEP"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2500&pause=900&color=00E676&center=true&vCenter=true&width=720&height=50&lines=FALCON+MD+%7C+MULTI-SESSION+WHATSAPP+BOT;QADEER+XTECH+APIS+%7C+MEDIA+%2B+AI;MY+OWN+BAILEYS+FORK;BUILDING+BOTS+THAT+NEVER+SLEEP"/>
 
 <br/>
 
@@ -15,7 +15,7 @@
 
 **SPEED. SCALE. STABILITY. — BOTS THAT NEVER SLEEP.**
 
-I build high-performance WhatsApp bots and my own API platform. My work runs **FALCON MD** — an 80-server multi-session bot fleet — plus the **Qadeer XTech APIs** and my own **Baileys fork**.
+I build high-performance WhatsApp bots and my own API platform. My work runs **FALCON MD** — a multi-session WhatsApp bot fleet — plus the **Qadeer XTech APIs** and my own **Baileys fork**.
 
 </div>
 
@@ -44,12 +44,12 @@ I build high-performance WhatsApp bots and my own API platform. My work runs **F
 </td>
 <td width="50%" valign="top">
 
-**LIVE NUMBERS**
+**AT A GLANCE**
 
-- 🖥️ **80** Falcon servers running
-- 👥 **578+** peak active sessions
+- 🤖 Multi-session WhatsApp bots
 - ⏱️ **24/7** uptime, no sleep
 - 📦 Own Baileys fork & API platform
+- ⚡ Fast, stable, never offline
 
 </td>
 </tr>
@@ -81,7 +81,7 @@ I build high-performance WhatsApp bots and my own API platform. My work runs **F
 
 ### 🤖 FALCON MD
 
-Multi-session WhatsApp bot built for scale — **80 servers, 578+ sessions, 24/7**.
+Multi-session WhatsApp bot built for scale — **24/7 uptime**.
 
 Per-number identity, owner portal, pairing site, `.play` / `.video` / `.fb` on my own APIs.
 
