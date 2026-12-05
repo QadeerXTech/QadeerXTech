@@ -123,9 +123,9 @@ Interactive buttons, lists & carousels, atomic credentials, media fixes.
 
 <br/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=QadeerXTech&show_icons=true&hide_border=true&rank_icon=github&include_all_commits=true&bg_color=0B1F17&title_color=00E676&icon_color=FFD700&text_color=E6FFF0&ring_color=00C853"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=QadeerXTech&theme=tokyonight"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=QadeerXTech&layout=compact&hide_border=true&bg_color=0B1F17&title_color=00E676&text_color=E6FFF0&langs_count=8"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=QadeerXTech&theme=tokyonight"/>
 
 <br/><br/>
 
@@ -135,17 +135,6 @@ Interactive buttons, lists & carousels, atomic credentials, media fixes.
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=00C853" width="100%"/>
-
-<div align="center">
-
-## 🔥 CONTRIBUTION JOURNEY
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=QadeerXTech&bg_color=0B1F17&color=E6FFF0&line=00E676&point=FFD700&area=true&area_color=00C853&hide_border=true&custom_title=ABDUL%20QADEER%20BROHI%20%7C%20CONTRIBUTION%20GRAPH"/>
-
-</div>
-
-<br/>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=00C853" width="100%"/>
 
