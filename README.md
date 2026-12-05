@@ -1,91 +1,89 @@
-Qadeer-AI Profile
+# Abdul Qadeer Brohi — QADEER XD
 
 <p align="center">
-    <img src="https://files.catbox.moe/cvn0l6.jpg" width="100%" style="margin-left: auto;margin-right: auto;display: block;">
+  <b>WhatsApp Bot Developer & API Engineer</b><br>
+  <i>Building FALCON MD, Qadeer XTech APIs & my own Baileys fork</i>
 </p>
-
-About Me :
-
-· Hello There, Qadeer-AI Is Here 🚀
 
 <p align="center">
-<a href="https://github.com/QadeerXTech"><img title="Author" src="https://img.shields.io/badge/Qadeer-AI-blue.svg?style=for-the-badge&logo=github"></a>
-<p align="center"> 
-  Visitor Count<br>
-  <img src="https://profile-counter.glitch.me/QadeerXTech/count.svg" />
+  <a href="https://github.com/QadeerXTech"><img src="https://img.shields.io/badge/GitHub-QadeerXTech-181717?style=for-the-badge&logo=github" alt="GitHub"></a>
+  <a href="https://qadeer-xtech-apis.vercel.app/"><img src="https://img.shields.io/badge/APIs-Qadeer%20XTech-00C853?style=for-the-badge" alt="Qadeer XTech APIs"></a>
+  <a href="https://www.falconmd.cyou"><img src="https://img.shields.io/badge/FALCON%20MD-Website-7C3AED?style=for-the-badge" alt="FALCON MD"></a>
 </p>
 
-Spotify Music :
+---
+
+## 👋 About Me
+
+Hi, I'm **Abdul Qadeer Brohi** — known as **QADEER XD** (QadeerXTech).
+
+I build high-performance WhatsApp bots and my own API platform. My work runs **FALCON MD**, an 80-server multi-session WhatsApp bot fleet, plus the **Qadeer XTech APIs** and my own **Baileys fork** — all built for speed, stability and scale.
+
+- 🔥 **FALCON MD** — multi-session WhatsApp bot, 80 servers, 578+ active sessions, 24/7 uptime
+- ⚡ **Qadeer XTech APIs** — my own API platform: media downloads, AI, search & more
+- 📦 **QadeerXTech Baileys** — my own Baileys fork with interactive messages & media fixes
+
+---
+
+## 🚀 My Work
+
+### FALCON MD
+Multi-session WhatsApp bot built for scale — **80 servers, 578+ active sessions, 24/7 uptime**.
+
+- Per-number identity & bot names, owner portal, pairing site
+- `.play` / `.video` / `.fb` on my own APIs, status view, view-once tools
+- Website: https://www.falconmd.cyou
+
+### Qadeer XTech APIs
+My own API platform — https://qadeer-xtech-apis.vercel.app/
+
+- **Media:** YouTube MP3/MP4, Facebook, Instagram, TikTok, Spotify downloads
+- **AI:** ChatGPT, AI image & AI video generation
+- **Search & more:** YouTube search, Pinterest, MovieBox, channel tools
+
+### QadeerXTech Baileys
+My own fork of Baileys (`qadeerxtechxbaileys`) — the WhatsApp Web library behind my bots.
+
+- Interactive buttons, lists & carousels in `sendMessage`
+- Atomic credentials, media re-upload fixes, pairing-code support
+- Repo: https://github.com/QadeerXTech/QadeerXTechxbaileys
+
+---
+
+## 🛠️ Tech Stack
+
+<p>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB">
+  <img src="https://img.shields.io/badge/Heroku-430098?style=for-the-badge&logo=heroku&logoColor=white" alt="Heroku">
+  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel">
+  <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express">
+</p>
+
+---
+
+## 📊 GitHub Stats
 
 <p align="center">
-  <a href="https://open.spotify.com/track/bfdadf6c-de9e-468b-bbfa-ffeb7c395aec?si=Btfle_keSyysCVtV-bZvFQ&utm_source=copy-link" target="_blank"><img src="https://now-playing-on-spotify.vercel.app/api/spotify" alt="Spotify Now Playing" width="350"/></a></p>
-
-· 00:00 ━❍──────── 12:27
-· ↻ㅤㅤ⊲ㅤㅤⅡㅤㅤ⊳ㅤㅤ↺ㅤ
-
----
-
-I'm currently learning:
-
-· JavaScript
-· Html
-· PHP
-· Css
-· Python
-· C++
-· Machine Learning
-· Artificial Intelligence
-
----
-
-B i o d a t a 🎨
-
-```kt
-fun main() {
-    println("About Me 🐾")
-    val name = "Qadeer Brahvi"
-    println("My name is $name")
-    
-    val age = 19
-    val gender = "Male"
-    
-    println("Age : $age Years") 
-    println("Gender : $gender")
-    println("AI & Programming Enthusiast 👨‍💻")
-}
-```
-
----
-
-Status 🚀
+  <img src="https://github-readme-stats.vercel.app/api?username=QadeerXTech&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=QadeerXTech&theme=tokyonight&hide_border=true" alt="GitHub Streak">
+</p>
 
 <p align="center">
-  <a href="https://github.com/QadeerXTech"><img src="https://github-readme-streak-stats.herokuapp.com/?user=QadeerXTech&theme=tokyonight&hide_border=false&properties=background&border=%239611C5FF" /><a>
-</p>
-
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=QadeerXTech&show_icons=true&theme=radical" />
-
-</p>
-
-<a href="https://github.com/QadeerXTech">
-
-<p align="center">
-  <a href="https://github.com/QadeerXTech"><img src="https://github-profile-trophy.vercel.app/?username=QadeerXTech&theme=radical&margin-w=20&no-bg=true&no-frame=false" /><a>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=QadeerXTech&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages">
 </p>
 
 ---
 
-Connect With Me:
+## 🔗 Connect With Me
 
-<p align="left">
-<a href="https://github.com/QadeerXTech" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="qadeerxtech" height="30" width="40" /></a>
-</p>
-
----
-
-"THe Master 
+- 💬 **WhatsApp Channel:** https://whatsapp.com/channel/0029VbAkAEhCRs1g8MmyEJ2K
+- 🌐 **APIs:** https://qadeer-xtech-apis.vercel.app/
+- 🤖 **FALCON MD:** https://www.falconmd.cyou
+- 💻 **GitHub:** https://github.com/QadeerXTech
 
 ---
 
-QadeerXTech
+<p align="center"><i>Abdul Qadeer Brohi • QADEER XD • QadeerXTech</i></p>
